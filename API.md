@@ -1,5 +1,5 @@
 ### Models
-- [**Student**](API Student)
+- [**Student**](API-Student)
   - students/
   - students/\<int:pk\>
 - **Crawler**
