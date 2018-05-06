@@ -4,13 +4,13 @@
 # API
 ## [[Student|RESTful-API-Specification:-Student]]
 - **[[student/|RESTful-API-Specification:-Student#list-resource]]**
-  - *get*: get student list
-  - *post*: create new student
+  - *[[get|RESTful-API-Specification:-Student#get]]*: get student list
+  - *[[post|RESTful-API-Specification:-Student#post]]*: create new student
 - **[[student/\<int:pk\>/|RESTful-API-Specification:-Student#instance-resource]]**
-  - *get*: get the student
-  - *put*: replace information of the student
-  - *patch*: update information of the student
-  - *delete*: delete the student 
+  - *[[get|RESTful-API-Specification:-Student#get-1]]*: get the student
+  - *[[put|RESTful-API-Specification:-Student#put]]*: replace information of the student
+  - *[[patch|RESTful-API-Specification:-Student#patch]]*: update information of the student
+  - *[[delete|RESTful-API-Specification:-Student#delete]]*: delete the student 
 
 ## Crawler
 **Note:** this api is only for the *admin users*
