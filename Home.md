@@ -37,7 +37,7 @@
 ## [[College|RESTful-API-Specification:-College]]
 - **[[colleges/|RESTful-API-Specification:-College#list-resource]]**
   - *[[get|RESTful-API-Specification:-College#get]]*
-- **[[colleges/\<int:pk\>/|RESTful-API-Specification:-College#instance-resource]**
+- **[[colleges/\<int:pk\>/|RESTful-API-Specification:-College#instance-resource]]**
   - *[[get|RESTful-API-Specification:-College#get-1]]*
 
 ## [[Department|RESTful-API-Specification:-Department]]
