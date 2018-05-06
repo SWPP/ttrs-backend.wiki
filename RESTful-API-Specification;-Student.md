@@ -2,7 +2,7 @@ The **`Student`** is custom user model that extends default Django `User` model.
 
 Property | Description
 ----------- | --------------
-id | The unique identifier of default Django
+id | The default Django unique identifier
 username | The unique identifier of `User` model
 password | The hashed password of the student
 email | The email address of the student
