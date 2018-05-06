@@ -1,2 +1,2 @@
 # API
-- [Student](#RESTful-API-Specification:-Student)
+- [[Student|RESTful-API-Specification:-Student]]
