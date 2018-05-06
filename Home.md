@@ -12,12 +12,12 @@
   - *[[patch|RESTful-API-Specification:-Student#patch]]*: update information of the student
   - *[[delete|RESTful-API-Specification:-Student#delete]]*: delete the student 
 
-## Crawler
+## [[Crawler|RESTful-API-Specification:-Crawler]]
 **Note:** this api is only for the *admin users*
-- **crawlers/**
-  - *get*: get crawler list
-  - *post*: create new crawler and start
-- **crawlers/\<int:pk\>/**
-  - *get*: get the crawler
-  - *put/patch*: cancel the crawler
-  - *delete*: delete the crawler
+- **[[crawlers/|RESTful-API-Specification:-Crawler#list-resource]]**
+  - *[[get|RESTful-API-Specification:-Crawler#get]]*: get crawler list
+  - *[[post|RESTful-API-Specification:-Crawler#post]]*: create new crawler and start
+- **[[crawlers/\<int:pk\>/|RESTful-API-Specification:-Crawler#instance-resource]]**
+  - *[[get|RESTful-API-Specification:-Crawler#get-1]]*: get the crawler
+  - *[[put/patch|RESTful-API-Specification:-Crawler#putpatch]]*: cancel the crawler
+  - *[[delete|RESTful-API-Specification:-Crawler#delete]]*: delete the crawler
