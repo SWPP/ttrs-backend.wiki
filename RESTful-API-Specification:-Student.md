@@ -234,7 +234,7 @@ major | Major id of the student | X | The major must belong to the department
 not_recommends | Id list of the courses that the student does not want to take | O | Can be empty list
 
 ### Request & Response Example
-Similar to **List Resource POST**
+Similar to **[List Resource POST](#request--response-example)**
 
 ## PATCH
 Update partial information of the student and return the student
