@@ -137,7 +137,7 @@ After a few seconds of request, the status of the crawling task will become 'can
 ### Params
 There is no parameters
 
-### Response Example
+### Request & Response Example
 ```json
 {
 }
