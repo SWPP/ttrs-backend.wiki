@@ -64,7 +64,7 @@ Creates a new crawling task and returns the new crawling task
 ### Params
 Param | Description | Required | Note
 -- | -- | -- | --
-year | Year for which the task will crawls | O | Input as plane text, not integer
+year | Year for which the task will crawls | O | Plane text, not integer
 semester | Semester for which the task will crawls | O | Must be one of ['1학기', '여름학기', '2학기', '겨울학기']
 
 ### Request & Response Example
