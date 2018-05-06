@@ -15,7 +15,7 @@ not_recommends | The courses that the student does not want to take
 ----------------------------------------------------------------------------------------------------------------
 # List Resource
 ```
-students/
+/students/
 ```
 ## Permissions
 **Authenticated** user only
@@ -178,7 +178,7 @@ HTTP 400 Bad Request
 # Instance Resource
 
 ```
-students/<int:student_id>/
+/students/<int:student_id>/
 ```
 
 ## Permissions
