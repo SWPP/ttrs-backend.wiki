@@ -1,13 +1,4 @@
-## [[Crawler|RESTful-API-Specification:-Crawler]]
-**Note:** this api is only for the *admin users*
-- **[[crawlers/|RESTful-API-Specification:-Crawler#list-resource]]**
-  - *[[get|RESTful-API-Specification:-Crawler#get]]*: get crawler list
-  - *[[post|RESTful-API-Specification:-Crawler#post]]*: create new crawler and start
-- **[[crawlers/\<int:pk\>/|RESTful-API-Specification:-Crawler#instance-resource]]**
-  - *[[get|RESTful-API-Specification:-Crawler#get-1]]*: get the crawler
-  - *[[put/patch|RESTful-API-Specification:-Crawler#putpatch]]*: cancel the crawler
-  - *[[delete|RESTful-API-Specification:-Crawler#delete]]*: delete the crawler
-
+# TTRS app
 ## [[Student|RESTful-API-Specification:-Student]]
 - **[[student/|RESTful-API-Specification:-Student#list-resource]]**
   - *[[get|RESTful-API-Specification:-Student#get]]*: get student list
@@ -47,3 +38,14 @@
   - *[[get|RESTful-API-Specification:-Major#get]]*
 - **[[majors/\<int:pk\>/|RESTful-API-Specification:-Major#instance-resource]]**
   - *[[get|RESTful-API-Specification:-Major#get-1]]*
+
+# Manager app
+## [[Crawler|RESTful-API-Specification:-Crawler]]
+**Note:** this api is only for the *admin users*
+- **[[crawlers/|RESTful-API-Specification:-Crawler#list-resource]]**
+  - *[[get|RESTful-API-Specification:-Crawler#get]]*: get crawler list
+  - *[[post|RESTful-API-Specification:-Crawler#post]]*: create new crawler and start
+- **[[crawlers/\<int:pk\>/|RESTful-API-Specification:-Crawler#instance-resource]]**
+  - *[[get|RESTful-API-Specification:-Crawler#get-1]]*: get the crawler
+  - *[[put/patch|RESTful-API-Specification:-Crawler#putpatch]]*: cancel the crawler
+  - *[[delete|RESTful-API-Specification:-Crawler#delete]]*: delete the crawler
