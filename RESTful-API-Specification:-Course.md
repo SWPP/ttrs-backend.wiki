@@ -54,7 +54,7 @@ HTTP 200 OK
         "department": 1,
         "major": null
     },
-    ...(omitted)
+    ...
 ]
 ```
 
