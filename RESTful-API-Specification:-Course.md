@@ -3,7 +3,7 @@ Property | Description | Note
 id | The default Django unique identifier
 code | The unique identifier of *Seoul National University*
 name | The name of the course
-type | The type of the course | One of ['교양', '전필', '전선', '일선', '교직']
+type | The type of the course | One of '교양', '전필', '전선', '일선' or '교직'
 grade | The targeted university year
 credit | The number of credits of the course
 college | The college which created the course
