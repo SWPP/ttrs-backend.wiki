@@ -11,9 +11,9 @@
 
 ## [[Course|RESTful-API-Specification:-Course]]
 - **[[courses/|RESTful-API-Specification:-Course#list-resource]]**
-  - *[[get|RESTful-API-Specification:-Course#get]]*
+  - *[[get|RESTful-API-Specification:-Course#get]]*: get course list
 - **[[courses/\<int:pk\>/|RESTful-API-Specification:-Course#instance-resource]]**
-  - *[[get|RESTful-API-Specification:-Course#get-1]]*
+  - *[[get|RESTful-API-Specification:-Course#get-1]]*: get the course
 
 ## [[Lecture|RESTful-API-Specification:-Lecture]]
 - **[[lectures/|RESTful-API-Specification:-Lecture#list-resource]]**
