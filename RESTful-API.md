@@ -1,5 +1,5 @@
 # TTRS app
-**/ttrs/**
+```/ttrs/```
 ## [[Student|RESTful-API-Specification:-Student]]
 - **[[students/|RESTful-API-Specification:-Student#list-resource]]**
   - *[[get|RESTful-API-Specification:-Student#get]]*: get student list
@@ -41,6 +41,7 @@
   - *[[get|RESTful-API-Specification:-Major#get-1]]*
 
 # Manager app
+```/manager/```
 ## [[Crawler|RESTful-API-Specification:-Crawler]]
 **Note:** this api is only for the *admin users*
 - **[[crawlers/|RESTful-API-Specification:-Crawler#list-resource]]**
