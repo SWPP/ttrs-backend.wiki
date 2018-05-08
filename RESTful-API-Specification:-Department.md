@@ -48,7 +48,7 @@ Vary: Accept
 ```
 
 -------------------------------------------------------------------------------------------------------------------
-# Instance Resource
+# Detail Resource
 
 ```
 /ttrs/departments/<int:department_id>/
