@@ -1,4 +1,5 @@
 # TTRS app
+**/ttrs/**
 ## [[Student|RESTful-API-Specification:-Student]]
 - **[[students/|RESTful-API-Specification:-Student#list-resource]]**
   - *[[get|RESTful-API-Specification:-Student#get]]*: get student list
