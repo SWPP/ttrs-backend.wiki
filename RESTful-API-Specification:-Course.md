@@ -14,7 +14,7 @@ major | The major which created the course
 ----------------------------------------------------------------------------------------------------------------
 # List Resource
 ```
-/courses/
+/ttrs/courses/
 ```
 ## Permissions
 **Authenticated** user only
@@ -25,7 +25,7 @@ Returns a list of all courses
 ### Request & Response Example
 **Success** with no params
 ```json
-GET /courses/
+GET /ttrs/courses/
 ```
 ```json
 HTTP 200 OK
@@ -60,7 +60,7 @@ HTTP 200 OK
 
 **Success** with a param
 ```json
-GET /courses/?credit=10
+GET /ttrs/courses/?credit=10
 ```
 ```json
 HTTP 200 OK
@@ -82,7 +82,7 @@ HTTP 200 OK
 
 **Error**: Invalid params
 ```json
-GET /courses/?department__ndame=eifw&null=3r2&name=23f&department=eif&credit=1d
+GET /ttrs/courses/?department__ndame=eifw&null=3r2&name=23f&department=eif&credit=1d
 ```
 ```json
 HTTP 400 Bad Request
@@ -106,7 +106,7 @@ HTTP 400 Bad Request
 # Instance Resource
 
 ```
-/courses/<int:course_id>/
+/ttrs/courses/<int:course_id>/
 ```
 
 ## Permissions
@@ -118,7 +118,7 @@ Returns the course
 ### Request & Response Example
 **Success**
 ```json
-GET /courses/192/
+GET /ttrs/courses/192/
 ```
 ```json
 HTTP 200 OK
