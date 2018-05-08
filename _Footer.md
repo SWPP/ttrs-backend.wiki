@@ -1,1 +1,1 @@
-### If you found any errors or typos, or have a question, please feel free to leave an [issue](https://github.com/SWPP/ttrs-backend/issues/new).
+**If you found any errors or typos, or have a question, please feel free to leave an [issue](https://github.com/SWPP/ttrs-backend/issues/new).**
