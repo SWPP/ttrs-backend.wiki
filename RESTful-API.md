@@ -4,7 +4,7 @@
 - **[[students/|RESTful-API-Specification:-Student#list-resource]]**
   - *[[get|RESTful-API-Specification:-Student#get]]*: get student list
   - *[[post|RESTful-API-Specification:-Student#post]]*: create new student
-- **[[students/\<int:pk\>/|RESTful-API-Specification:-Student#instance-resource]]**
+- **[[students/\<int:pk\>/|RESTful-API-Specification:-Student#detail-resource]]**
   - *[[get|RESTful-API-Specification:-Student#get-1]]*: get the student
   - *[[put|RESTful-API-Specification:-Student#put]]*: replace information of the student
   - *[[patch|RESTful-API-Specification:-Student#patch]]*: update information of the student
@@ -13,31 +13,43 @@
 ## [[Course|RESTful-API-Specification:-Course]]
 - **[[courses/|RESTful-API-Specification:-Course#list-resource]]**
   - *[[get|RESTful-API-Specification:-Course#get]]*: get course list
-- **[[courses/\<int:pk\>/|RESTful-API-Specification:-Course#instance-resource]]**
+- **[[courses/\<int:pk\>/|RESTful-API-Specification:-Course#detail-resource]]**
   - *[[get|RESTful-API-Specification:-Course#get-1]]*: get the course
 
 ## [[Lecture|RESTful-API-Specification:-Lecture]]
 - **[[lectures/|RESTful-API-Specification:-Lecture#list-resource]]**
   - *[[get|RESTful-API-Specification:-Lecture#get]]*: get lecture list
-- **[[lectures/\<int:pk\>/|RESTful-API-Specification:-Lecture#instance-resource]]**
+- **[[lectures/\<int:pk\>/|RESTful-API-Specification:-Lecture#detail-resource]]**
   - *[[get|RESTful-API-Specification:-Lecture#get-1]]*: get the lecture
+
+## [[Evaluation|RESTful-API-Specification:-Evaluation]]
+- **[[evaluations|RESTful-API-Specification:-Evaluation#list-resource]]**
+  - *[[get|RESTful-API-Specification:-Evaluation#get]]*: get evaluation list
+  - *[[post|RESTful-API-Specification:-Evaluation#post]]*: 
+- **[[evaluations/\<int:pk\>/|RESTful-API-Specification:-Evaluation#detail-resource]]**
+  - *[[get|RESTful-API-Specification:-Evaluation#get-1]]*: get the evaluation
+  - *[[put|RESTful-API-Specification:-Evaluation#put]]*: replace the data of the evaluation
+  - *[[patch|RESTful-API-Specification:-Evaluation#patch]]*: update the data of the evaluation
+  - *[[delete|RESTful-API-Specification:-Evaluation#delete]]*: delete the evaluation
+- **[[evaluations/\<int:pk\>/likeit/|RESTful-API-Specification:-Evaluation#like-it]]**
+  - *[[get|RESTful-API-Specification:-Evaluation#get-2]]*: increase the 'like it' of the evaluation by 1
 
 ## [[College|RESTful-API-Specification:-College]]
 - **[[colleges/|RESTful-API-Specification:-College#list-resource]]**
   - *[[get|RESTful-API-Specification:-College#get]]*: get college list
-- **[[colleges/\<int:pk\>/|RESTful-API-Specification:-College#instance-resource]]**
+- **[[colleges/\<int:pk\>/|RESTful-API-Specification:-College#detail-resource]]**
   - *[[get|RESTful-API-Specification:-College#get-1]]*: get the college
 
 ## [[Department|RESTful-API-Specification:-Department]]
 - **[[departments/|RESTful-API-Specification:-Department#list-resource]]**
   - *[[get|RESTful-API-Specification:-Department#get]]*: get department list
-- **[[departments/\<int:pk\>/|RESTful-API-Specification:-Department#instance-resource]]**
+- **[[departments/\<int:pk\>/|RESTful-API-Specification:-Department#detail-resource]]**
   - *[[get|RESTful-API-Specification:-Department#get-1]]*: get the department
 
 ## [[Major|RESTful-API-Specification:-Major]]
 - **[[majors/|RESTful-API-Specification:-Major#list-resource]]**
   - *[[get|RESTful-API-Specification:-Major#get]]*: get major list
-- **[[majors/\<int:pk\>/|RESTful-API-Specification:-Major#instance-resource]]**
+- **[[majors/\<int:pk\>/|RESTful-API-Specification:-Major#detail-resource]]**
   - *[[get|RESTful-API-Specification:-Major#get-1]]*: get the major
 
 # Manager app
@@ -49,7 +61,7 @@
 - **[[crawlers/|RESTful-API-Specification:-Crawler#list-resource]]**
   - *[[get|RESTful-API-Specification:-Crawler#get]]*: get crawler list
   - *[[post|RESTful-API-Specification:-Crawler#post]]*: create new crawler and start
-- **[[crawlers/\<int:pk\>/|RESTful-API-Specification:-Crawler#instance-resource]]**
+- **[[crawlers/\<int:pk\>/|RESTful-API-Specification:-Crawler#detail-resource]]**
   - *[[get|RESTful-API-Specification:-Crawler#get-1]]*: get the crawler
   - *[[put/patch|RESTful-API-Specification:-Crawler#putpatch]]*: cancel the crawler
   - *[[delete|RESTful-API-Specification:-Crawler#delete]]*: delete the crawler
