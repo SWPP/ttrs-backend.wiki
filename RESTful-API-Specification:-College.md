@@ -13,7 +13,7 @@ departments | The departments which belong to the college
 **Authenticated** user only
 
 ## GET
-Returns a list of all courses with the name
+Returns a list of all colleges with the name
 
 ### Request & Response Example
 **Success** with no params
