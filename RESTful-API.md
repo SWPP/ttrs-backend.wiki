@@ -1,9 +1,9 @@
 # TTRS app
 ## [[Student|RESTful-API-Specification:-Student]]
-- **[[student/|RESTful-API-Specification:-Student#list-resource]]**
+- **[[students/|RESTful-API-Specification:-Student#list-resource]]**
   - *[[get|RESTful-API-Specification:-Student#get]]*: get student list
   - *[[post|RESTful-API-Specification:-Student#post]]*: create new student
-- **[[student/\<int:pk\>/|RESTful-API-Specification:-Student#instance-resource]]**
+- **[[students/\<int:pk\>/|RESTful-API-Specification:-Student#instance-resource]]**
   - *[[get|RESTful-API-Specification:-Student#get-1]]*: get the student
   - *[[put|RESTful-API-Specification:-Student#put]]*: replace information of the student
   - *[[patch|RESTful-API-Specification:-Student#patch]]*: update information of the student
