@@ -103,7 +103,7 @@ HTTP 400 Bad Request
 ```
 
 -------------------------------------------------------------------------------------------------------------------
-# Instance Resource
+# Detail Resource
 
 ```
 /ttrs/courses/<int:course_id>/
