@@ -15,7 +15,7 @@ not_recommends | The courses that the student does not want to take
 ----------------------------------------------------------------------------------------------------------------
 # List Resource
 ```
-/students/
+/ttrs/students/
 ```
 ## Permissions
 **Authenticated** user only
@@ -73,7 +73,7 @@ HTTP 403 Forbidden
 --------------------------------------------------------------------------------------------------------------
 # Create Resource
 ```
-/students/signup/
+/ttrs/students/signup/
 ```
 ## Permissions
 **Allow Any** user
@@ -186,7 +186,7 @@ HTTP 400 Bad Request
 # Detail Resource
 
 ```
-/students/my/
+/ttrs/students/my/
 ```
 
 ## Permissions
