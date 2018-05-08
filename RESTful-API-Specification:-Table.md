@@ -64,11 +64,9 @@ HTTP 200 OK
 ```
 
 ## POST
-Delete 
+Delete all instances for each given table and returns new(updated) statuses.
 
-**IMPORTANT**: you should post a request to the development server not distributed server, or the crawling task will fails.
-
-**Note**: The server will run the crawling task on background, and automatically update its status to the database.
+**Note**: Be careful for the cascading deletions.
 
 ### Params
 Param | Description | Required | Note
