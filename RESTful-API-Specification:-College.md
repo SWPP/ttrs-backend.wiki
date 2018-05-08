@@ -47,7 +47,7 @@ Vary: Accept
 # Instance Resource
 
 ```
-/ttrs/colleges/<int:course_id>/
+/ttrs/colleges/<int:college_id>/
 ```
 
 ## Permissions
