@@ -183,6 +183,7 @@ HTTP 400 Bad Request
 
 ## Permissions
 Requester should be **Authenticated** and should be _the_ **Student**
+
 In other words, only that student can access to the student's information.
 
 ## GET
