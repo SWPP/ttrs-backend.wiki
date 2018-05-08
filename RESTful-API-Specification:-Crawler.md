@@ -105,7 +105,7 @@ HTTP 400 Bad Request
 ```
 
 -------------------------------------------------------------------------------------------------------------------
-# Instance Resource
+# Detail Resource
 
 ```
 /manager/crawlers/<int:crawler_id>/
