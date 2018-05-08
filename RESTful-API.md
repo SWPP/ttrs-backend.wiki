@@ -18,27 +18,27 @@
 
 ## [[Lecture|RESTful-API-Specification:-Lecture]]
 - **[[lectures/|RESTful-API-Specification:-Lecture#list-resource]]**
-  - *[[get|RESTful-API-Specification:-Lecture#get]]*
+  - *[[get|RESTful-API-Specification:-Lecture#get]]*: get lecture list
 - **[[lectures/\<int:pk\>/|RESTful-API-Specification:-Lecture#instance-resource]]**
-  - *[[get|RESTful-API-Specification:-Lecture#get-1]]*
+  - *[[get|RESTful-API-Specification:-Lecture#get-1]]*: get the lecture
 
 ## [[College|RESTful-API-Specification:-College]]
 - **[[colleges/|RESTful-API-Specification:-College#list-resource]]**
-  - *[[get|RESTful-API-Specification:-College#get]]*
+  - *[[get|RESTful-API-Specification:-College#get]]*: get college list
 - **[[colleges/\<int:pk\>/|RESTful-API-Specification:-College#instance-resource]]**
-  - *[[get|RESTful-API-Specification:-College#get-1]]*
+  - *[[get|RESTful-API-Specification:-College#get-1]]*: get the college
 
 ## [[Department|RESTful-API-Specification:-Department]]
 - **[[departments/|RESTful-API-Specification:-Department#list-resource]]**
-  - *[[get|RESTful-API-Specification:-Department#get]]*
+  - *[[get|RESTful-API-Specification:-Department#get]]*: get department list
 - **[[departments/\<int:pk\>/|RESTful-API-Specification:-Department#instance-resource]]**
-  - *[[get|RESTful-API-Specification:-Department#get-1]]*
+  - *[[get|RESTful-API-Specification:-Department#get-1]]*: get the department
 
 ## [[Major|RESTful-API-Specification:-Major]]
 - **[[majors/|RESTful-API-Specification:-Major#list-resource]]**
-  - *[[get|RESTful-API-Specification:-Major#get]]*
+  - *[[get|RESTful-API-Specification:-Major#get]]*: get major list
 - **[[majors/\<int:pk\>/|RESTful-API-Specification:-Major#instance-resource]]**
-  - *[[get|RESTful-API-Specification:-Major#get-1]]*
+  - *[[get|RESTful-API-Specification:-Major#get-1]]*: get the major
 
 # Manager app
 ```/manager/```
