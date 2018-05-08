@@ -11,7 +11,7 @@ started | The time when the crawling task started
 ----------------------------------------------------------------------------------------------------------------
 # List Resource
 ```
-/crawlers/
+/manager/crawlers/
 ```
 ## Permissions
 **Authenticated Admin** user only
@@ -106,7 +106,7 @@ HTTP 400 Bad Request
 # Instance Resource
 
 ```
-/crawlers/<int:crawler_id>/
+/manager/crawlers/<int:crawler_id>/
 ```
 
 ## Permissions
