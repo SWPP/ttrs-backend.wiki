@@ -59,6 +59,8 @@ HTTP 403 Forbidden
 ## POST
 Creates a new crawling task and returns the new crawling task
 
+**IMPORTANT**: you should post a request to the development server not distributed server, or the crawling task will fails.
+
 **Note**: The server will run the crawling task on background, and automatically update its status to the database.
 
 ### Params
