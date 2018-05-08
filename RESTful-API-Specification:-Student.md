@@ -70,6 +70,14 @@ HTTP 403 Forbidden
 }
 ```
 
+--------------------------------------------------------------------------------------------------------------
+# Create Resource
+```
+/students/signup/
+```
+## Permissions
+**Allow Any** user
+
 ## POST
 Creates a new student and returns the new student instance.
 
@@ -175,19 +183,17 @@ HTTP 400 Bad Request
 ```
 
 ----------------------------------------------------------------------------------------------------------------------------
-# Instance Resource
+# Retrieve Resource
 
 ```
-/students/<int:student_id>/
+/students/my/
 ```
 
 ## Permissions
-Requester should be **Authenticated** and should be _the_ **Student**
-
-In other words, only that student can access to the student's information.
+**Authenticated** user only
 
 ## GET
-Returns the student
+Returns the student who is the requester.
 
 ### Response Example
 **Success**
@@ -211,11 +217,11 @@ HTTP 200 OK
     ]
 }
 ```
-**Error**: Requester is not the student
+**Error**: Requester is not a student
 ```json
-HTTP 403 Forbidden
+HTTP 404 Not Found
 {
-    "detail": "You do not have permission to perform this action."
+    "detail": "Not found."
 }
 ```
 
