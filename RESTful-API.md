@@ -42,7 +42,9 @@
 
 # Manager app
 ```/manager/```
+
 **Note:** these API is only for the *admin users*
+
 ## [[Crawler|RESTful-API-Specification:-Crawler]]
 - **[[crawlers/|RESTful-API-Specification:-Crawler#list-resource]]**
   - *[[get|RESTful-API-Specification:-Crawler#get]]*: get crawler list
