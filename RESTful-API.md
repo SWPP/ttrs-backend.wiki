@@ -26,7 +26,7 @@
 ## [[Evaluation|RESTful-API-Specification:-Evaluation]]
 - **[[evaluations|RESTful-API-Specification:-Evaluation#list-resource]]**
   - *[[get|RESTful-API-Specification:-Evaluation#get]]*: get evaluation list
-  - *[[post|RESTful-API-Specification:-Evaluation#post]]*: 
+  - *[[post|RESTful-API-Specification:-Evaluation#post]]*: create new evaluation
 - **[[evaluations/\<int:pk\>/|RESTful-API-Specification:-Evaluation#detail-resource]]**
   - *[[get|RESTful-API-Specification:-Evaluation#get-1]]*: get the evaluation
   - *[[put|RESTful-API-Specification:-Evaluation#put]]*: replace the data of the evaluation
