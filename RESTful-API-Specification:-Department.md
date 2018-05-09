@@ -29,19 +29,23 @@ Vary: Accept
 
 [
     {
-        "id": 93,
+        "id": 1,
+        "majors": [
+            {
+                "id": 44,
+                "college": 1,
+                "name": "연합전공 영상매체예술",
+                "department": 1
+            }
+        ],
         "name": "조소과",
-        "college": 23
+        "college": 1
     },
     {
-        "id": 94,
+        "id": 2,
+        "majors": [],
         "name": "국악과",
-        "college": 24
-    },
-    {
-        "id": 95,
-        "name": "영어영문학과",
-        "college": 25
+        "college": 2
     },
     ...
 ]
@@ -63,7 +67,7 @@ Returns the department with the majors
 ### Request & Response Example
 **Success**
 ```json
-GET /ttrs/departments/133/
+GET /ttrs/departments/1/
 ```
 ```json
 HTTP 200 OK
@@ -72,22 +76,16 @@ Content-Type: application/json
 Vary: Accept
 
 {
-    "id": 133,
+    "id": 1,
     "majors": [
         {
-            "id": 68,
-            "college": 31,
-            "name": "기계공학전공",
-            "department": 133
-        },
-        {
-            "id": 69,
-            "college": 31,
-            "name": "우주항공공학전공",
-            "department": 133
+            "id": 44,
+            "college": 1,
+            "name": "연합전공 영상매체예술",
+            "department": 1
         }
     ],
-    "name": "기계항공공학부",
-    "college": 31
+    "name": "조소과",
+    "college": 1
 }
 ```
