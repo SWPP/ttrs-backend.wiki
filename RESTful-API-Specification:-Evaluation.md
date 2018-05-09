@@ -255,7 +255,8 @@ HTTP 204 No Content
 The requester should be **Student** and _not_ be **author** of the evaluation
 
 ## GET
-Increase the 'like it' of the evaluation by 1 and returns the instance
+Increase the 'like it' of the evaluation by 1 and returns the instance <br>
+If the requester already have increased 'like it' of the evaluation, there will be no effect.
 
 ### Request & Response Example
 **Success**
@@ -281,6 +282,46 @@ Vary: Accept
 **Error**: The requester is the author of the evaluation
 ```json
 GET /ttrs/evaluations/1/likeit/
+```
+```json
+HTTP 403 Forbidden
+Allow: GET, HEAD, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
+{
+    "detail": "You do not have permission to perform this action."
+}
+```
+
+## DELETE
+Decrease the 'like it' of the evaluation by 1 and returns the instance
+If the requester haven't increased 'like it' of the evaluation yet, there will be no effect.
+
+### Request & Response Example
+**Success**
+```json
+DELETE /ttrs/evaluations/3/likeit/
+```
+```json
+HTTP 200 OK
+Allow: GET, HEAD, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
+{
+    "id": 3,
+    "rate": 4,
+    "like_it": 8,
+    "author": 3,
+    "lecture": 1,
+    "comment": "zz"
+}
+```
+
+**Error**: The requester is the author of the evaluation
+```json
+DELETE /ttrs/evaluations/1/likeit/
 ```
 ```json
 HTTP 403 Forbidden
