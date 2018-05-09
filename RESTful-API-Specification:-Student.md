@@ -91,7 +91,7 @@ grade | University year of the student | O | Must be a integer of 1~4
 college | College id of the student | O
 department | Department id of the student | X | The department must belong to the college
 major | Major id of the student | X | The major must belong to the department
-not_recommends | Id list of the courses that the student does not want to take | O | Can be empty list
+not_recommends | Id list of the courses that the student does not want to take | X
 
 ### Request & Response Example
 **Success**
@@ -238,7 +238,7 @@ grade | University year of the student | O | Must be a integer of 1~4
 college | College id of the student | O
 department | Department id of the student | X | The department must belong to the college
 major | Major id of the student | X | The major must belong to the department
-not_recommends | Id list of the courses that the student does not want to take | O | Can be empty list
+not_recommends | Id list of the courses that the student does not want to take | X
 
 ### Request & Response Example
 Similar to **[List Resource POST](#request--response-example)**
