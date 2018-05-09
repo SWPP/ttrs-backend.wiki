@@ -2,7 +2,7 @@ Property | Description | Note
 ----------- | -------------- | -------------------
 id | The default Django unique identifier
 rate | The rate which the author gave to the lecture
-like_it | The number of times received 'like it' from other students
+like_it | The students who sended 'like it' to the evaluation | Can not include the author
 author | The student who wrote the evaluation
 comment | The comment which the author leaved | Must not be empty
 lecture | The lecture the student evaluated
@@ -33,19 +33,32 @@ Vary: Accept
 [
     {
         "id": 1,
-        "rate": 10,
-        "like_it": 44,
         "author": 2,
-        "comment": "gg",
+        "rate": 1,
+        "like_it": [
+            3,
+            4
+        ],
+        "comment": "1111",
         "lecture": 1
     },
     {
         "id": 2,
+        "author": 3,
         "rate": 2,
-        "like_it": 39,
-        "author": 2,
-        "comment": "ggd",
-        "lecture": 2
+        "like_it": [
+            4
+        ],
+        "comment": "2222",
+        "lecture": 18
+    },
+    {
+        "id": 3,
+        "author": 4,
+        "rate": 3,
+        "like_it": [],
+        "comment": "3333",
+        "lecture": 20
     }
 ]
 ```
@@ -63,11 +76,14 @@ Vary: Accept
 [
     {
         "id": 1,
-        "rate": 10,
-        "like_it": 44,
         "author": 2,
-        "comment": "gg",
-        "lecture": 1
+        "rate": 1,
+        "like_it": [
+            3,
+            4
+        ],
+        "lecture": 1,
+        "comment": "1111"
     }
 ]
 ```
@@ -86,9 +102,9 @@ lecture | Id of the evaluated lecture | O
 **Success**
 ```json
 {
-    "rate": 10,
+    "rate": 3,
     "comment": "asdf",
-    "lecture": 3
+    "lecture": 1
 }
 ```
 ```json
@@ -99,11 +115,11 @@ Vary: Accept
 
 {
     "id": 4,
-    "rate": 10,
-    "like_it": 0,
-    "author": 2,
+    "author": 3,
+    "rate": 3,
+    "like_it": [],
     "comment": "asdf",
-    "lecture": 3
+    "lecture": 1
 }
 ```
 
@@ -151,7 +167,7 @@ Returns the evaluation
 ### Request & Response Example
 **Success**
 ```json
-GET /ttrs/evaluations/4/
+GET /ttrs/evaluations/2/
 ```
 ```json
 HTTP 200 OK
@@ -160,12 +176,14 @@ Content-Type: application/json
 Vary: Accept
 
 {
-    "id": 4,
-    "rate": 10,
-    "like_it": 0,
-    "author": 2,
-    "lecture": 3,
-    "comment": "asdf"
+    "id": 2,
+    "author": 3,
+    "rate": 2,
+    "like_it": [
+        4
+    ],
+    "lecture": 18,
+    "comment": "2222"
 }
 ```
 
@@ -181,9 +199,10 @@ comment | Comment of the evaluation | O | Must not be empty string
 ### Request & Response Example
 **Success**
 ```json
+PUT /ttrs/evaluations/2/
 {
-    "rate": 9,
-    "comment": "asdfghjkl"
+    "rate": 4,
+    "comment": "22223333"
 }
 ```
 ```json
@@ -193,12 +212,14 @@ Content-Type: application/json
 Vary: Accept
 
 {
-    "id": 4,
-    "rate": 9,
-    "like_it": 0,
-    "author": 2,
-    "lecture": 3,
-    "comment": "asdfghjkl"
+    "id": 2,
+    "author": 3,
+    "rate": 4,
+    "like_it": [
+        4
+    ],
+    "lecture": 18,
+    "comment": "22223333"
 }
 ```
 
@@ -214,8 +235,9 @@ comment | Comment of the evaluation | Must not be empty string
 ### Request & Response Example
 **Success**
 ```json
+PATCH /ttrs/evaluations/2/
 {
-    "rate": 2
+    "comment": "222233334444"
 }
 ```
 ```json
@@ -225,12 +247,14 @@ Content-Type: application/json
 Vary: Accept
 
 {
-    "id": 4,
-    "rate": 2,
-    "like_it": 0,
-    "author": 2,
-    "lecture": 3,
-    "comment": "asdfghjkl"
+    "id": 2,
+    "author": 3,
+    "rate": 4,
+    "like_it": [
+        4
+    ],
+    "lecture": 18,
+    "comment": "222233334444"
 }
 ```
 
@@ -261,27 +285,30 @@ If the requester already have increased 'like it' of the evaluation, there will 
 ### Request & Response Example
 **Success**
 ```json
-GET /ttrs/evaluations/3/likeit/
+GET /ttrs/evaluations/1/likeit/
 ```
 ```json
 HTTP 200 OK
-Allow: GET, HEAD, OPTIONS
+Allow: GET, DELETE, HEAD, OPTIONS
 Content-Type: application/json
 Vary: Accept
 
 {
-    "id": 3,
-    "rate": 4,
-    "like_it": 9,
-    "author": 3,
+    "id": 1,
+    "author": 2,
+    "rate": 1,
+    "like_it": [
+        3,
+        4
+    ],
     "lecture": 1,
-    "comment": "zz"
+    "comment": "1111"
 }
 ```
 
 **Error**: The requester is the author of the evaluation
 ```json
-GET /ttrs/evaluations/1/likeit/
+GET /ttrs/evaluations/2/likeit/
 ```
 ```json
 HTTP 403 Forbidden
@@ -301,35 +328,22 @@ If the requester haven't increased 'like it' of the evaluation yet, there will b
 ### Request & Response Example
 **Success**
 ```json
-DELETE /ttrs/evaluations/3/likeit/
-```
-```json
-HTTP 200 OK
-Allow: GET, HEAD, OPTIONS
-Content-Type: application/json
-Vary: Accept
-
-{
-    "id": 3,
-    "rate": 4,
-    "like_it": 8,
-    "author": 3,
-    "lecture": 1,
-    "comment": "zz"
-}
-```
-
-**Error**: The requester is the author of the evaluation
-```json
 DELETE /ttrs/evaluations/1/likeit/
 ```
 ```json
-HTTP 403 Forbidden
-Allow: GET, HEAD, OPTIONS
+HTTP 200 OK
+Allow: GET, DELETE, HEAD, OPTIONS
 Content-Type: application/json
 Vary: Accept
 
 {
-    "detail": "You do not have permission to perform this action."
+    "id": 1,
+    "author": 2,
+    "rate": 1,
+    "like_it": [
+        4
+    ],
+    "lecture": 1,
+    "comment": "1111"
 }
 ```
