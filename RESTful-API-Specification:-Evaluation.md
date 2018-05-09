@@ -295,7 +295,7 @@ Vary: Accept
 ```
 
 ## DELETE
-Decrease the 'like it' of the evaluation by 1 and returns the instance
+Decrease the 'like it' of the evaluation by 1 and returns the instance <br>
 If the requester haven't increased 'like it' of the evaluation yet, there will be no effect.
 
 ### Request & Response Example
