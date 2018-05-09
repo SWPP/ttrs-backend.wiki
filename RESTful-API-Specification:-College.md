@@ -28,16 +28,122 @@ Vary: Accept
 
 [
     {
-        "id": 23,
+        "id": 1,
+        "departments": [
+            {
+                "id": 1,
+                "majors": [
+                    {
+                        "id": 44,
+                        "college": 1,
+                        "name": "연합전공 영상매체예술",
+                        "department": 1
+                    }
+                ],
+                "name": "조소과",
+                "college": 1
+            },
+            {
+                "id": 31,
+                "majors": [],
+                "name": "서양화과",
+                "college": 1
+            },
+            {
+                "id": 32,
+                "majors": [
+                    {
+                        "id": 8,
+                        "college": 1,
+                        "name": "디자인전공",
+                        "department": 32
+                    },
+                    {
+                        "id": 9,
+                        "college": 1,
+                        "name": "공예전공",
+                        "department": 32
+                    },
+                    {
+                        "id": 48,
+                        "college": 1,
+                        "name": "연계전공 통합창의디자인",
+                        "department": 32
+                    }
+                ],
+                "name": "디자인학부",
+                "college": 1
+            },
+            {
+                "id": 73,
+                "majors": [],
+                "name": "동양화과",
+                "college": 1
+            }
+        ],
         "name": "미술대학"
     },
     {
-        "id": 24,
+        "id": 2,
+        "departments": [
+            {
+                "id": 2,
+                "majors": [],
+                "name": "국악과",
+                "college": 2
+            },
+            {
+                "id": 33,
+                "majors": [
+                    {
+                        "id": 10,
+                        "college": 2,
+                        "name": "작곡전공",
+                        "department": 33
+                    },
+                    {
+                        "id": 45,
+                        "college": 2,
+                        "name": "이론전공",
+                        "department": 33
+                    }
+                ],
+                "name": "작곡과",
+                "college": 2
+            },
+            {
+                "id": 34,
+                "majors": [
+                    {
+                        "id": 11,
+                        "college": 2,
+                        "name": "피아노전공",
+                        "department": 34
+                    },
+                    {
+                        "id": 13,
+                        "college": 2,
+                        "name": "현악전공",
+                        "department": 34
+                    },
+                    {
+                        "id": 14,
+                        "college": 2,
+                        "name": "관악전공",
+                        "department": 34
+                    }
+                ],
+                "name": "기악과",
+                "college": 2
+            },
+            {
+                "id": 46,
+                "majors": [],
+                "name": "성악과",
+                "college": 2
+            }
+        ],
         "name": "음악대학"
-    },
-    {
-        "id": 25,
-        "name": "인문대학"
     },
     ...
 ]
@@ -68,27 +174,57 @@ Content-Type: application/json
 Vary: Accept
 
 {
-    "id": 23,
+    "id": 1,
     "departments": [
         {
-            "id": 93,
+            "id": 1,
+            "majors": [
+                {
+                    "id": 44,
+                    "college": 1,
+                    "name": "연합전공 영상매체예술",
+                    "department": 1
+                }
+            ],
             "name": "조소과",
-            "college": 23
+            "college": 1
         },
         {
-            "id": 121,
-            "name": "동양화과",
-            "college": 23
-        },
-        {
-            "id": 122,
+            "id": 31,
+            "majors": [],
             "name": "서양화과",
-            "college": 23
+            "college": 1
         },
         {
-            "id": 123,
+            "id": 32,
+            "majors": [
+                {
+                    "id": 8,
+                    "college": 1,
+                    "name": "디자인전공",
+                    "department": 32
+                },
+                {
+                    "id": 9,
+                    "college": 1,
+                    "name": "공예전공",
+                    "department": 32
+                },
+                {
+                    "id": 48,
+                    "college": 1,
+                    "name": "연계전공 통합창의디자인",
+                    "department": 32
+                }
+            ],
             "name": "디자인학부",
-            "college": 23
+            "college": 1
+        },
+        {
+            "id": 73,
+            "majors": [],
+            "name": "동양화과",
+            "college": 1
         }
     ],
     "name": "미술대학"
