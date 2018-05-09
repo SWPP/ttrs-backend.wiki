@@ -3,8 +3,9 @@
 ## [[Student|RESTful-API-Specification:-Student]]
 - **[[students/|RESTful-API-Specification:-Student#list-resource]]**
   - *[[get|RESTful-API-Specification:-Student#get]]*: get student list
+- **[[students/signup|RESTful-API-Specification:-Student#create-resource]]**
   - *[[post|RESTful-API-Specification:-Student#post]]*: create new student
-- **[[students/\<int:pk\>/|RESTful-API-Specification:-Student#detail-resource]]**
+- **[[students/my/|RESTful-API-Specification:-Student#detail-resource]]**
   - *[[get|RESTful-API-Specification:-Student#get-1]]*: get the student
   - *[[put|RESTful-API-Specification:-Student#put]]*: replace information of the student
   - *[[patch|RESTful-API-Specification:-Student#patch]]*: update information of the student
