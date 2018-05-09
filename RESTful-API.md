@@ -3,7 +3,7 @@
 ## [[Student|RESTful-API-Specification:-Student]]
 - **[[students/|RESTful-API-Specification:-Student#list-resource]]**
   - *[[get|RESTful-API-Specification:-Student#get]]*: get student list
-- **[[students/signup|RESTful-API-Specification:-Student#create-resource]]**
+- **[[students/signup/|RESTful-API-Specification:-Student#create-resource]]**
   - *[[post|RESTful-API-Specification:-Student#post]]*: create new student
 - **[[students/my/|RESTful-API-Specification:-Student#detail-resource]]**
   - *[[get|RESTful-API-Specification:-Student#get-1]]*: get the student
