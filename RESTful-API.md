@@ -54,6 +54,8 @@
 - **[[majors/\<int:pk\>/|RESTful-API-Specification:-Major#detail-resource]]**
   - *[[get|RESTful-API-Specification:-Major#get-1]]*: get the major
 
+## [[Major|RESTful-API-Specification:-Recommend]]
+
 # Manager app
 ```/manager/```
 
