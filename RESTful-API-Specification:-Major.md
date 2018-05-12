@@ -11,13 +11,13 @@ department | The department which the major belongs to
 /ttrs/majors/
 ```
 ## Permissions
-**Authenticated** user only
+**Allow Any** user
 
 ## GET
 Returns a list of all majors
 
 ### Request & Response Example
-**Success**
+**Success** with no param
 ```json
 GET /ttrs/majors/
 ```
@@ -50,7 +50,28 @@ Vary: Accept
 ]
 ```
 
+**Success** with a param
+```json
+GET /ttrs/majors/?department__college=10
+```
+```json
+HTTP 200 OK
+Allow: GET, HEAD, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
+[
+    {
+        "id": 6,
+        "college": 10,
+        "name": "치의학학사과정",
+        "department": 36
+    }
+]
+```
+
 -------------------------------------------------------------------------------------------------------------------
+To be deleted...
 # Detail Resource
 
 ```
