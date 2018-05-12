@@ -1,11 +1,11 @@
 The **`Crawler`** represents a crawling task.
 
-Property | Description
------------ | --------------
+Property | Description | Note
+----------- | -------------- | ---
 id | The default Django unique identifier
-status | The status and progress of the crawling task <br>status is one of ['creating', 'running', 'finished'] or error message
+status | The status and progress of the crawling task | Starts with one of ['creating', 'running', 'finished'] or is  error message
 year | The year for which the task crawls
-semester | The semester for which the task crawls
+semester | The semester for which the task crawls | One of '1학기', '여름학기', '2학기', '겨울학기'
 started | The time when the crawling task started
 
 ----------------------------------------------------------------------------------------------------------------
