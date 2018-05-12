@@ -10,10 +10,10 @@ departments | The departments which belong to the college
 /ttrs/colleges/
 ```
 ## Permissions
-**Authenticated** user only
+**Allow Any** user
 
 ## GET
-Returns a list of all colleges with the name
+Returns a list of all colleges
 
 ### Request & Response Example
 **Success** with no params
@@ -149,7 +149,139 @@ Vary: Accept
 ]
 ```
 
+**Success** with a param
+```json
+GET /ttrs/colleges/?name=공과대학
+```
+```json
+HTTP 200 OK
+Allow: GET, HEAD, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
+[
+    {
+        "id": 8,
+        "departments": [
+            {
+                "id": 33,
+                "majors": [],
+                "name": "전기·정보공학부",
+                "college": 8
+            },
+            {
+                "id": 44,
+                "majors": [],
+                "name": "컴퓨터공학부",
+                "college": 8
+            },
+            {
+                "id": 45,
+                "majors": [],
+                "name": "조선해양공학과",
+                "college": 8
+            },
+            {
+                "id": 46,
+                "majors": [
+                    {
+                        "id": 12,
+                        "college": 8,
+                        "name": "우주항공공학전공",
+                        "department": 46
+                    },
+                    {
+                        "id": 13,
+                        "college": 8,
+                        "name": "기계공학전공",
+                        "department": 46
+                    }
+                ],
+                "name": "기계항공공학부",
+                "college": 8
+            },
+            {
+                "id": 47,
+                "majors": [],
+                "name": "건설환경공학부",
+                "college": 8
+            },
+            {
+                "id": 48,
+                "majors": [],
+                "name": "원자핵공학과",
+                "college": 8
+            },
+            {
+                "id": 49,
+                "majors": [],
+                "name": "에너지자원공학과",
+                "college": 8
+            },
+            {
+                "id": 50,
+                "majors": [
+                    {
+                        "id": 23,
+                        "college": 8,
+                        "name": "연합전공 기술경영",
+                        "department": 50
+                    },
+                    {
+                        "id": 57,
+                        "college": 8,
+                        "name": "산업공학전공",
+                        "department": 50
+                    }
+                ],
+                "name": "산업공학과",
+                "college": 8
+            },
+            {
+                "id": 69,
+                "majors": [],
+                "name": "협동과정 기술경영·경제·정책전공",
+                "college": 8
+            },
+            {
+                "id": 71,
+                "majors": [
+                    {
+                        "id": 26,
+                        "college": 8,
+                        "name": "건축학과 건축학전공(5년제)",
+                        "department": 71
+                    },
+                    {
+                        "id": 27,
+                        "college": 8,
+                        "name": "건축학과 건축공학전공",
+                        "department": 71
+                    }
+                ],
+                "name": "건축학과",
+                "college": 8
+            },
+            {
+                "id": 78,
+                "majors": [],
+                "name": "재료공학부",
+                "college": 8
+            },
+            {
+                "id": 79,
+                "majors": [],
+                "name": "화학생물공학부",
+                "college": 8
+            }
+        ],
+        "name": "공과대학"
+    }
+]
+```
+
 -------------------------------------------------------------------------------------------------------------------
+**To be deleted...**
 # Detail Resource
 
 ```
@@ -157,10 +289,10 @@ Vary: Accept
 ```
 
 ## Permissions
-**Authenticated** user only
+**Allow Any** user
 
 ## GET
-Returns the course with the departments
+Returns the course
 
 ### Request & Response Example
 **Success**
