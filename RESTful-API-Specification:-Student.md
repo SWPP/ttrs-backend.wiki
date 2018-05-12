@@ -1,7 +1,7 @@
 The **`Student`** is custom user model that extends default Django `User` model.
 
-Property | Description
------------ | --------------
+Property | Description | Note
+----------- | -------------- | --------------
 id | The default Django unique identifier
 username | The unique identifier of `User` model
 password | The hashed password of the student
@@ -11,6 +11,9 @@ college | The college which the student attends
 department | The department which the student attends
 major | The major which the student attends
 not_recommends | The courses that the student does not want to take
+my_time_tables | The time tables of the students | There should be only one my time table with certain year and semester.
+bookmarked_time_tables | The time tables which the student bookmarked
+received_time_tables | The time tables which the student received
 
 ----------------------------------------------------------------------------------------------------------------
 # List Resource
@@ -18,7 +21,7 @@ not_recommends | The courses that the student does not want to take
 /ttrs/students/
 ```
 ## Permissions
-**Authenticated** user only
+**Authenticated** user only (I don't sure if it is right permission.)
 
 ## GET
 Returns a list of all current students
@@ -90,11 +93,10 @@ Param | Description | Required | Note
 username | Username which identifies the student | O
 password | (unhashed) Password of the student | O | Must be unhashed password or validation function will hash the already hashed password again.
 email | Email address of the student | O | The host must be 'snu.ac.kr'
-grade | University year of the student | O | Must be a integer of 1~4
+grade | University year of the student | O
 college | College id of the student | O
 department | Department id of the student | X | The department must belong to the college
 major | Major id of the student | X | The major must belong to the department
-not_recommends | Id list of the courses that the student does not want to take | X
 
 ### Request & Response Example
 **Success**
@@ -103,31 +105,31 @@ not_recommends | Id list of the courses that the student does not want to take |
     "username": "user3",
     "password": "!Q@W#E$R",
     "email": "user3@snu.ac.kr",
-    "grade": 1,
+    "grade": 2,
     "college": 1,
-    "department": 1,
-    "major": null,
-    "not_recommends": [
-        1,
-        4
-    ]
+    "department": null,
+    "major": null
 }
 ```
 ```json
 HTTP 201 Created
+Allow: POST, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
 {
-    "id": 4,
+    "id": 10,
     "username": "user3",
-    "password": "pbkdf2_sha256$100000$39SzmJ3aKgEl$PPMuA57V8BYvpn85BbxmXdILYHDrhdLu3HpTOWAGZXU=",
+    "password": "pbkdf2_sha256$100000$AcLDQdBecCjq$2aO6omPwI+VoPuENp1Hf6GrjcVS6ejEStrwlZQR9yiY=",
     "email": "user3@snu.ac.kr",
-    "grade": 1,
+    "grade": 2,
     "college": 1,
-    "department": 1,
+    "department": null,
     "major": null,
-    "not_recommends": [
-        1,
-        4
-    ]
+    "not_recommends": [],
+    "my_time_tables": [],
+    "bookmarked_time_tables": [],
+    "received_time_tables": []
 }
 ```
 
@@ -160,8 +162,7 @@ HTTP 400 Bad Request
     "grade": null,
     "college": null,
     "department": null,
-    "major": null,
-    "not_recommends": []
+    "major": null
 }
 ```
 ```json
@@ -193,7 +194,8 @@ HTTP 400 Bad Request
 ```
 
 ## Permissions
-**Authenticated** user only
+**Authenticated** user only <br>
+**Student** only
 
 ## GET
 Returns the student who is the requester.
@@ -202,29 +204,40 @@ Returns the student who is the requester.
 **Success**
 ```json
 HTTP 200 OK
+Allow: GET, PUT, PATCH, DELETE, HEAD, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
 {
-    "id": 2,
+    "id": 4,
     "username": "user1",
-    "password": "pbkdf2_sha256$100000$KDg5h1Qgs6uS$IX/rzNIj+eXvfkGawphAU5ccNBz/QhFMZZFaXZVXfO0=",
+    "password": "pbkdf2_sha256$100000$dHQ1upHqC0Yk$zzBJU9v8yU5O3saNdvxk9V7F0k1e2FN7Y6HMLktywWU=",
     "email": "user1@snu.ac.kr",
-    "grade": 3,
-    "college": 3,
-    "department": 42,
+    "grade": 1,
+    "college": 1,
+    "department": 19,
     "major": null,
-    "not_recommends": [
-        1,
-        3,
-        81,
-        477,
-        998
-    ]
+    "not_recommends": [],
+    "my_time_tables": [
+        22,
+        27
+    ],
+    "bookmarked_time_tables": [
+        18
+    ],
+    "received_time_tables": []
 }
 ```
+
 **Error**: Requester is not a student
 ```json
-HTTP 404 Not Found
+HTTP 403 Forbidden
+Allow: GET, PUT, PATCH, DELETE, HEAD, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
 {
-    "detail": "Not found."
+    "detail": "You do not have permission to perform this action."
 }
 ```
 
@@ -237,11 +250,10 @@ Param | Description | Required | Note
 username | Username which identifies the student | O
 password | (unhashed) Password of the student | O | Must be unhashed password or validation function will hash the already hashed password again.
 email | Email address of the student | O | The host must be 'snu.ac.kr'
-grade | University year of the student | O | Must be a integer of 1~4
+grade | University year of the student | O
 college | College id of the student | O
 department | Department id of the student | X | The department must belong to the college
 major | Major id of the student | X | The major must belong to the department
-not_recommends | Id list of the courses that the student does not want to take | X
 
 ### Request & Response Example
 Similar to **[List Resource POST](#request--response-example)**
@@ -255,42 +267,45 @@ Param | Description | Note
 username | Username which identifies the student
 password | (unhashed) Password of the student | Must be unhashed password or validation function will hash the already hashed password again.
 email | Email address of the student | The host must be 'snu.ac.kr'
-grade | University year of the student | Must be a integer of 1~4
+grade | University year of the student
 college | College id of the student
 department | Department id of the student | The department must belong to the college
 major | Major id of the student | The major must belong to the department
-not_recommends | Id list of the courses that the student does not want to take | Can be empty list
 
 ### Request & Response Example
 **Success**
 ```json
 {
+    "username": "user9",
     "email": "user1@snu.ac.kr",
-    "grade": 3,
-    "major": null,
-    "not_recommends": [
-        1,
-        3,
-        81
-    ]
+    "grade": 4,
+    "department": null
 }
 ```
 ```json
 HTTP 200 OK
+Allow: GET, PUT, PATCH, DELETE, HEAD, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
 {
-    "id": 2,
-    "username": "user1",
-    "password": "pbkdf2_sha256$100000$KDg5h1Qgs6uS$IX/rzNIj+eXvfkGawphAU5ccNBz/QhFMZZFaXZVXfO0=",
+    "id": 4,
+    "username": "user9",
+    "password": "pbkdf2_sha256$100000$dHQ1upHqC0Yk$zzBJU9v8yU5O3saNdvxk9V7F0k1e2FN7Y6HMLktywWU=",
     "email": "user1@snu.ac.kr",
-    "grade": 3,
-    "college": 3,
-    "department": 42,
+    "grade": 4,
+    "college": 1,
+    "department": null,
     "major": null,
-    "not_recommends": [
-        1,
-        3,
-        81
-    ]
+    "not_recommends": [],
+    "my_time_tables": [
+        22,
+        27
+    ],
+    "bookmarked_time_tables": [
+        18
+    ],
+    "received_time_tables": []
 }
 ```
 
