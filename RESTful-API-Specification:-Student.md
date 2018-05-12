@@ -27,47 +27,50 @@ Returns a list of all current students
 **Success**
 ```json
 HTTP 200 OK
+Allow: GET, HEAD, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
 [
     {
-        "college": 3, 
-        "department": 42, 
-        "email": "user1@snu.ac.kr", 
-        "grade": 3, 
-        "id": 2, 
-        "major": null, 
-        "not_recommends": [
-            1, 
-            3, 
-            81, 
-            477, 
-            998
-        ], 
-        "password": "pbkdf2_sha256$100000$KDg5h1Qgs6uS$IX/rzNIj+eXvfkGawphAU5ccNBz/QhFMZZFaXZVXfO0=", 
-        "username": "user1"
-    }, 
-    {
-        "college": 3, 
-        "department": 67, 
-        "email": "user2@snu.ac.kr", 
-        "grade": 4, 
-        "id": 3, 
-        "major": 25, 
-        "not_recommends": [
-            7, 
+        "id": 4,
+        "username": "user1",
+        "password": "pbkdf2_sha256$100000$dHQ1upHqC0Yk$zzBJU9v8yU5O3saNdvxk9V7F0k1e2FN7Y6HMLktywWU=",
+        "email": "user1@snu.ac.kr",
+        "grade": 1,
+        "college": 1,
+        "department": 19,
+        "major": null,
+        "not_recommends": [],
+        "my_time_tables": [
+            22,
+            27
+        ],
+        "bookmarked_time_tables": [
             18
-        ], 
-        "password": "pbkdf2_sha256$100000$sPO7y5ADrbah$G3F11OdV92MziU2PPKWmMnB18fxcKHc+6CxLNawvi5s=", 
-        "username": "user2"
+        ],
+        "received_time_tables": []
+    },
+    {
+        "id": 5,
+        "username": "user2",
+        "password": "pbkdf2_sha256$100000$I64GpoqqaVUW$z9s1T0Bcs3SUfl3AFpe75w40XoJMP+6Hfg1m4+srdCk=",
+        "email": "user2@snu.ac.kr",
+        "grade": 3,
+        "college": 11,
+        "department": null,
+        "major": null,
+        "not_recommends": [],
+        "my_time_tables": [
+            28,
+            29
+        ],
+        "bookmarked_time_tables": [],
+        "received_time_tables": [
+            20
+        ]
     }
 ]
-```
-
-**Error**: Authentication fails
-```json
-HTTP 403 Forbidden
-{
-    "detail": "Authentication credentials were not provided."
-}
 ```
 
 --------------------------------------------------------------------------------------------------------------
