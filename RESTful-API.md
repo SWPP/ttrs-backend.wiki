@@ -45,6 +45,24 @@
   - *[[put/patch|RESTful-API-Specification:-MyTimeTable#putpatch]]*: update the my time table
   - *[[delete|RESTful-API-Specification:-MyTimeTable]]*: delete the my time table
 
+## [[BookmarkedTimeTable|RESTful-API-Specification:-BookmarkedTimeTable]]
+- **[[bookmarked-time-tables/|RESTful-API-Specification:-BookmarkedTimeTable#list-resource]]**
+  - *[[get|RESTful-API-Specification:-BookmarkedTimeTable#get]]*: get bookmarked time tables
+  - *[[post|RESTful-API-Specification:-BookmarkedTimeTable#post]]*: create new bookmarked time table or overwrite existing bookmarked time table
+- **[[bookmarked-time-tables/\<int:pk\>/|RESTful-API-Specification:-BookmarkedTimeTable#instance-resource]]**
+  - *[[get|RESTful-API-Specification:-BookmarkedTimeTable#get-1]]*: get the bookmarked time table
+  - *[[put/patch|RESTful-API-Specification:-BookmarkedTimeTable#putpatch]]*: update the bookmarked time table
+  - *[[delete|RESTful-API-Specification:-BookmarkedTimeTable]]*: delete the bookmarked time table
+
+## [[ReceivedTimeTable|RESTful-API-Specification:-ReceivedTimeTable]]
+- **[[received-time-tables/|RESTful-API-Specification:-ReceivedTimeTable#list-resource]]**
+  - *[[get|RESTful-API-Specification:-ReceivedTimeTable#get]]*: get received time tables
+- **[[received-time-tables/\<int:pk\>/|RESTful-API-Specification:-ReceivedTimeTable#instance-resource]]**
+  - *[[get|RESTful-API-Specification:-ReceivedTimeTable#get-1]]*: get the received time table
+  - *[[delete|RESTful-API-Specification:-ReceivedTimeTable]]*: delete the received time table
+- **[[received-time-tables/\<int:pk\>/receive/|RESTful-API-Specification:-ReceivedTimeTable#receive]]**
+  - *[[get|RESTful-API-Specification:-ReceivedTimeTable#get-2]]*: receive the time table
+
 ## [[College|RESTful-API-Specification:-College]]
 - **[[colleges/|RESTful-API-Specification:-College#list-resource]]**
   - *[[get|RESTful-API-Specification:-College#get]]*: get college list
