@@ -36,6 +36,15 @@
   - *[[get|RESTful-API-Specification:-Evaluation#get-2]]*: do 'like it' of the evaluation
   - *[[delete|RESTful-API-Specification:-Evaluation#delete-1]]*: cancel 'like it' of the evaluation
 
+## [[MyTimeTable|RESTful-API-Specification:-MyTimeTable]]
+- **[[my-time-tables/|RESTful-API-Specification:-MyTimeTable#list-resource]]**
+  - * [[get|RESTful-API-Specification:-MyTimeTable#get]]*: get my time tables
+  - * [[post|RESTful-API-Specification:-MyTimeTable#post]]*: create new my time table or overwrite existing my time table
+- **[[my-time-tables/\<int:pk\>/|RESTful-API-Specification:-MyTimeTable#instance-resource]]**
+  - *[[get|RESTful-API-Specification:-MyTimeTable#get-1]]*: get the my time table
+  - *[[put/patch|RESTful-API-Specification:-MyTimeTable#putpatch]]: update the my time table
+  - *[[delete|RESTful-API-Specification:-MyTimeTable]]: delete the my time table
+
 ## [[College|RESTful-API-Specification:-College]]
 - **[[colleges/|RESTful-API-Specification:-College#list-resource]]**
   - *[[get|RESTful-API-Specification:-College#get]]*: get college list
