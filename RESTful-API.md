@@ -48,7 +48,7 @@
 ## [[BookmarkedTimeTable|RESTful-API-Specification:-BookmarkedTimeTable]]
 - **[[bookmarked-time-tables/|RESTful-API-Specification:-BookmarkedTimeTable#list-resource]]**
   - *[[get|RESTful-API-Specification:-BookmarkedTimeTable#get]]*: get bookmarked time tables
-  - *[[post|RESTful-API-Specification:-BookmarkedTimeTable#post]]*: create new bookmarked time table or overwrite existing bookmarked time table
+  - *[[post|RESTful-API-Specification:-BookmarkedTimeTable#post]]*: create new bookmarked time table
 - **[[bookmarked-time-tables/\<int:pk\>/|RESTful-API-Specification:-BookmarkedTimeTable#instance-resource]]**
   - *[[get|RESTful-API-Specification:-BookmarkedTimeTable#get-1]]*: get the bookmarked time table
   - *[[put/patch|RESTful-API-Specification:-BookmarkedTimeTable#putpatch]]*: update the bookmarked time table
