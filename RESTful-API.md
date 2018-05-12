@@ -33,8 +33,8 @@
   - *[[patch|RESTful-API-Specification:-Evaluation#patch]]*: update the data of the evaluation
   - *[[delete|RESTful-API-Specification:-Evaluation#delete]]*: delete the evaluation
 - **[[evaluations/\<int:pk\>/likeit/|RESTful-API-Specification:-Evaluation#like-it]]**
-  - *[[get|RESTful-API-Specification:-Evaluation#get-2]]*: increase the 'like it' of the evaluation by 1
-  - *[[delete|RESTful-API-Specification:-Evaluation#delete-1]]*: decrease the 'like it' of the evaluation by 1
+  - *[[get|RESTful-API-Specification:-Evaluation#get-2]]*: do 'like it' of the evaluation
+  - *[[delete|RESTful-API-Specification:-Evaluation#delete-1]]*: cancel 'like it' of the evaluation
 
 ## [[College|RESTful-API-Specification:-College]]
 - **[[colleges/|RESTful-API-Specification:-College#list-resource]]**
