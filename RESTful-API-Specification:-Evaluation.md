@@ -159,7 +159,7 @@ Vary: Accept
 
 ## Permissions
 **Authenticated** user only <br>
-**Student** or read-only
+The requester should be the **author** of the evaluation, or read-only
 
 ## GET
 Returns the evaluation
@@ -279,8 +279,8 @@ HTTP 204 No Content
 The requester should be **Student** and _not_ be **author** of the evaluation
 
 ## GET
-Increase the 'like it' of the evaluation by 1 and returns the instance <br>
-If the requester already have increased 'like it' of the evaluation, there will be no effect.
+Do 'like it' of the evaluation and returns the instance <br>
+If the requester already have done 'like it' of the evaluation, there will be no effect.
 
 ### Request & Response Example
 **Success**
@@ -322,8 +322,8 @@ Vary: Accept
 ```
 
 ## DELETE
-Decrease the 'like it' of the evaluation by 1 and returns the instance <br>
-If the requester haven't increased 'like it' of the evaluation yet, there will be no effect.
+Cancel 'like it' of the evaluation and returns the instance <br>
+If the requester have not done 'like it' of the evaluation, there will be no effect.
 
 ### Request & Response Example
 **Success**
