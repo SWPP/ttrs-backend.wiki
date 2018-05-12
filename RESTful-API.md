@@ -38,8 +38,8 @@
 
 ## [[MyTimeTable|RESTful-API-Specification:-MyTimeTable]]
 - **[[my-time-tables/|RESTful-API-Specification:-MyTimeTable#list-resource]]**
-  - * [[get|RESTful-API-Specification:-MyTimeTable#get]]*: get my time tables
-  - * [[post|RESTful-API-Specification:-MyTimeTable#post]]*: create new my time table or overwrite existing my time table
+  - *[[get|RESTful-API-Specification:-MyTimeTable#get]]*: get my time tables
+  - *[[post|RESTful-API-Specification:-MyTimeTable#post]]*: create new my time table or overwrite existing my time table
 - **[[my-time-tables/\<int:pk\>/|RESTful-API-Specification:-MyTimeTable#instance-resource]]**
   - *[[get|RESTful-API-Specification:-MyTimeTable#get-1]]*: get the my time table
   - *[[put/patch|RESTful-API-Specification:-MyTimeTable#putpatch]]: update the my time table
