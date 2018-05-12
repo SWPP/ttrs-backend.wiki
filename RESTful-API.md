@@ -42,8 +42,8 @@
   - *[[post|RESTful-API-Specification:-MyTimeTable#post]]*: create new my time table or overwrite existing my time table
 - **[[my-time-tables/\<int:pk\>/|RESTful-API-Specification:-MyTimeTable#instance-resource]]**
   - *[[get|RESTful-API-Specification:-MyTimeTable#get-1]]*: get the my time table
-  - *[[put/patch|RESTful-API-Specification:-MyTimeTable#putpatch]]: update the my time table
-  - *[[delete|RESTful-API-Specification:-MyTimeTable]]: delete the my time table
+  - *[[put/patch|RESTful-API-Specification:-MyTimeTable#putpatch]]*: update the my time table
+  - *[[delete|RESTful-API-Specification:-MyTimeTable]]*: delete the my time table
 
 ## [[College|RESTful-API-Specification:-College]]
 - **[[colleges/|RESTful-API-Specification:-College#list-resource]]**
