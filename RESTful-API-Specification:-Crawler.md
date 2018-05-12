@@ -14,7 +14,7 @@ started | The time when the crawling task started
 /manager/crawlers/
 ```
 ## Permissions
-**Authenticated Admin** user only
+**Admin** user only
 
 ## GET
 Returns a list of all crawling tasks
@@ -112,7 +112,7 @@ HTTP 400 Bad Request
 ```
 
 ## Permissions
-**Authenticated Admin** user only
+**Admin** user only
 
 ## GET
 Returns the crawler task
