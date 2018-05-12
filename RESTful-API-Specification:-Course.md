@@ -29,13 +29,17 @@ GET /ttrs/courses/
 ```
 ```json
 HTTP 200 OK
+Allow: GET, HEAD, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
 [
     {
         "id": 1,
-        "code": "L0441.000100",
-        "name": "핀란드어 1",
+        "code": "031.001",
+        "name": "글쓰기의 기초",
         "type": "교양",
-        "field": null,
+        "field": "학문의 기초-사고와 표현",
         "grade": 1,
         "credit": 3,
         "college": 1,
@@ -44,14 +48,14 @@ HTTP 200 OK
     },
     {
         "id": 2,
-        "code": "L0441.000200",
-        "name": "히브리어 1",
+        "code": "031.032",
+        "name": "창의적 사고와 표현",
         "type": "교양",
-        "field": null,
+        "field": "학문의 기초-사고와 표현",
         "grade": 1,
         "credit": 3,
-        "college": 1,
-        "department": 1,
+        "college": 2,
+        "department": null,
         "major": null
     },
     ...
@@ -64,17 +68,21 @@ GET /ttrs/courses/?credit=10
 ```
 ```json
 HTTP 200 OK
+Allow: GET, HEAD, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
 [
     {
-        "id": 1767,
+        "id": 987,
         "code": "801.301B",
         "name": "내과학 및 실습",
         "type": "전필",
-        "field": null,
+        "field": "",
         "grade": 3,
         "credit": 10,
-        "college": 14,
-        "department": 61,
+        "college": 17,
+        "department": 66,
         "major": null
     }
 ]
