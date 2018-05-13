@@ -163,3 +163,121 @@ X-Frame-Options: SAMEORIGIN
 }
 
 ```
+
+**Error**: field validation fails 2
+```json
+{
+    "title": "tt",
+    "memo": "memo",
+    "lectures": [1, 689]
+}
+```
+```json
+HTTP/1.1 400 Bad Request
+Allow: GET, POST, HEAD, OPTIONS
+Content-Length: 54
+Content-Type: application/json
+Date: Sun, 13 May 2018 18:14:30 GMT
+Server: WSGIServer/0.2 CPython/3.5.2
+Vary: Accept, Cookie
+X-Frame-Options: SAMEORIGIN
+
+{
+    "lectures": [
+        "Lectures should share same year and semester."
+    ]
+}
+```
+
+**Error**: field validation fails 3
+```json
+{
+    "title": "tt",
+    "memo": "memo",
+    "lectures": [689, 690]
+}
+```
+```json
+HTTP/1.1 400 Bad Request
+Allow: GET, POST, HEAD, OPTIONS
+Content-Length: 54
+Content-Type: application/json
+Date: Sun, 13 May 2018 18:14:30 GMT
+Server: WSGIServer/0.2 CPython/3.5.2
+Vary: Accept, Cookie
+X-Frame-Options: SAMEORIGIN
+
+{
+    "lectures": [
+        "All lectures should have distinct courses."
+    ]
+}
+```
+
+**Error**: field validation fails 4
+```json
+{
+    "title": "tt",
+    "memo": "memo",
+    "lectures": [689,720]
+}
+```
+```json
+HTTP/1.1 400 Bad Request
+Allow: GET, POST, HEAD, OPTIONS
+Content-Length: 54
+Content-Type: application/json
+Date: Sun, 13 May 2018 18:14:30 GMT
+Server: WSGIServer/0.2 CPython/3.5.2
+Vary: Accept, Cookie
+X-Frame-Options: SAMEORIGIN
+
+{
+    "lectures": [
+        "Time slots of lectures should not overlap."
+    ]
+}
+```
+
+-------------------------------------------------------------------------------------------------------------------
+# Detail Resource
+
+```
+/ttrs/bookmarked-time-tables/<int:my_time_table_id>/
+```
+
+## Permissions
+**Authenticated** user only <br>
+**Student** only
+
+## GET
+Returns a bookmarked timetime table corresponding to pk.
+
+### Request & Response Example
+**Success**
+```json
+GET /ttrs/my-time-tables/4/
+```
+```json
+HTTP/1.1 200 OK
+Allow: GET, PUT, PATCH, DELETE, HEAD, OPTIONS
+Content-Length: 149
+Content-Type: application/json
+Date: Sun, 13 May 2018 18:39:18 GMT
+Server: WSGIServer/0.2 CPython/3.5.2
+Vary: Accept, Cookie
+X-Frame-Options: SAMEORIGIN
+
+{
+    "bookmarked_at": "2018-05-14T03:11:05.775527+09:00", 
+    "id": 4, 
+    "lectures": [
+        689
+    ], 
+    "memo": "memo,", 
+    "owner": 47, 
+    "semester": "1학기", 
+    "title": "tt,", 
+    "year": 2018
+}
+```
