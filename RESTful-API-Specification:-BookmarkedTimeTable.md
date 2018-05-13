@@ -102,7 +102,7 @@ Creates a new bookmarked timetable of the requester and returns the timetable. <
 ### Params
 Param | Description | Required | Note
 ----- | ----------- | -------- | ----
-title | Title of the timetable | X
+title | Title of the timetable | X | If null or blank set to default value; `f'{year}년 {semester}'`
 memo | Memo of the timetable | X
 lectures | List of ids of the lectures that belong to bookmarking timetable | O | Should not be an empty list. <br> The lectures should share same year and semester. <br>The entire time slots should not overlap.
 
