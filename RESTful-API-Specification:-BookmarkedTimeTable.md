@@ -42,7 +42,7 @@ X-Frame-Options: SAMEORIGIN
         "bookmarked_at": "2018-05-14T02:56:12.989776+09:00", 
         "id": 2, 
         "lectures": [
-            683
+            283
         ], 
         "memo": "memo", 
         "owner": 47, 
@@ -64,4 +64,99 @@ X-Frame-Options: SAMEORIGIN
         "year": 2018
     }
 ]
+```
+**Success** with a param
+```json
+GET /ttrs/bookmarked-time-tables/?semester=여름학기
+```
+
+```json
+HTTP/1.1 200 OK
+Allow: GET, POST, HEAD, OPTIONS
+Content-Length: 299
+Content-Type: application/json
+Date: Sun, 13 May 2018 17:57:19 GMT
+Server: WSGIServer/0.2 CPython/3.5.2
+Vary: Accept, Cookie
+X-Frame-Options: SAMEORIGIN
+
+[
+    {
+        "bookmarked_at": "2018-05-14T02:56:12.989776+09:00", 
+        "id": 2, 
+        "lectures": [
+            283
+        ], 
+        "memo": "memo", 
+        "owner": 47, 
+        "semester": "여름학기", 
+        "title": "tt1", 
+        "year": 2018
+    }, 
+]
+```
+
+## POST
+Creates a new bookmarked timetable of the requester and returns the timetable. <br>
+
+### Params
+Param | Description | Required | Note
+----- | ----------- | -------- | ----
+title | Title of the timetable | O
+memo | Memo of the timetable | X
+lectures | List of ids of the lectures that belong to bookmarking timetable | O | Should not be an empty list. <br> The lectures should share same year and semester. <br>The entire time slots should not overlap.
+
+### Request & Response Example
+**Success**
+```json
+{
+    "title": "tt", 
+    "memo": "memo", 
+    "lectures": [689]
+}
+```
+```json
+HTTP/1.1 201 Created
+Allow: GET, POST, HEAD, OPTIONS
+Content-Length: 149
+Content-Type: application/json
+Date: Sun, 13 May 2018 18:11:05 GMT
+Server: WSGIServer/0.2 CPython/3.5.2
+Vary: Accept, Cookie
+X-Frame-Options: SAMEORIGIN
+
+{
+    "bookmarked_at": "2018-05-14T03:11:05.775527+09:00", 
+    "id": 4, 
+    "lectures": [
+        689
+    ], 
+    "memo": "memo", 
+    "owner": 47, 
+    "semester": "1학기", 
+    "title": "tt,", 
+    "year": 2018
+}
+```
+**Error**: field validation failes 1
+```json
+{
+}
+```
+```json
+HTTP/1.1 400 Bad Request
+Allow: GET, POST, HEAD, OPTIONS
+Content-Length: 54
+Content-Type: application/json
+Date: Sun, 13 May 2018 18:14:30 GMT
+Server: WSGIServer/0.2 CPython/3.5.2
+Vary: Accept, Cookie
+X-Frame-Options: SAMEORIGIN
+
+{
+    "lectures": [
+        "There should be at least one lecture."
+    ]
+}
+
 ```
