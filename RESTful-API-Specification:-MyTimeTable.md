@@ -96,7 +96,7 @@ If the student have a time table with given year and semester already, the exist
 ### Params
 Param | Description | Required | Note
 -- | -- | -- | --
-title | Title of the time table | X | If null or blank set to default value, `f'{year}년 {semester}'`
+title | Title of the time table | X | If null or blank, set to default value, `f'{year}년 {semester}'`
 memo | Memo of the time table | X
 lectures | List of id of the lectures which will be belong to the time table | O | Should not be empty list<br>The lectures should share same year and semester<br>The courses of the lectures should not share same course<br>The entire time slots should not overlap
 
