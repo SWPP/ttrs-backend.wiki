@@ -281,3 +281,62 @@ X-Frame-Options: SAMEORIGIN
     "year": 2018
 }
 ```
+
+## PUT/PATCH
+update a bookmarked timetable
+
+### Params
+Param | Descripion | Required | Note
+----- | ---------- | -------- | ---- 
+title | Title of the timetable | X | If null or blank, set to the default value; `f'{year}년 {semester}'`
+memo | Memo of the timetable | X 
+lectures | List of ids of the lectures that belong to the timetable | O | Sould not be empty list.<br>The lectures should belong to the same semester.<br>Any two lectures should not belong to the same course.<br> Any two timeslots should not overlap.
+
+### Request & Response Examples
+**Success **
+```json
+PUT /ttrs/bookmarked-time-tables/4/
+{
+    "title": "some other name", 
+    "memo": "some other memo", 
+    "lectures": [690]
+```
+```json
+HTTP/1.1 200 OK
+Allow: GET, PUT, PATCH, DELETE, HEAD, OPTIONS
+Content-Length: 173
+Content-Type: application/json
+Date: Sun, 13 May 2018 18:46:47 GMT
+Server: WSGIServer/0.2 CPython/3.5.2
+Vary: Accept, Cookie
+X-Frame-Options: SAMEORIGIN
+
+{
+    "bookmarked_at": "2018-05-14T03:11:05.775527+09:00", 
+    "id": 4, 
+    "lectures": [
+        690
+    ], 
+    "memo": "some other memo,", 
+    "owner": 47, 
+    "semester": "1학기", 
+    "title": "some other name,", 
+    "year": 2018
+}
+```
+
+## DELETE
+Deletes a bookmarked timetable.
+
+### Response Example
+**Success**
+```json
+HTTP/1.1 204 No Content
+Allow: GET, PUT, PATCH, DELETE, HEAD, OPTIONS
+Content-Length: 0
+Date: Sun, 13 May 2018 18:49:08 GMT
+Server: WSGIServer/0.2 CPython/3.5.2
+Vary: Accept, Cookie
+X-Frame-Options: SAMEORIGIN
+
+```
