@@ -65,11 +65,11 @@
 
 ## [[TimeTables|RESTful-API-Specification:-TimeTables]]
 - **[[time-tables/copy-to-my/|RESTful-API-Specification:-TimeTables#copy-to-my]]**
-  - *[[post|RESTful-API-Specification:-TimeTables#post]]*
+  - *[[post|RESTful-API-Specification:-TimeTables#post]]*: copy time table to my time table
 - **[[time-tables/bookmark/|RESTful-API-Specification:-TimeTables#bookmark]]**
-  - *[[post|RESTful-API-Specification:-TimeTables#post-1]]*
+  - *[[post|RESTful-API-Specification:-TimeTables#post-1]]*: add time table to bookmarked time tables
 - **[[time-tables/send/|RESTful-API-Specification:-TimeTables#send]]**
-  - *[[post|RESTful-API-Specification:-TimeTables#post-2]]*
+  - *[[post|RESTful-API-Specification:-TimeTables#post-2]]*: send time table to another user
 
 ## [[College|RESTful-API-Specification:-College]]
 - **[[colleges/|RESTful-API-Specification:-College#list-resource]]**
