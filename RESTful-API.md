@@ -63,6 +63,8 @@
 - **[[received-time-tables/\<int:pk\>/receive/|RESTful-API-Specification:-ReceivedTimeTable#receive]]**
   - *[[get|RESTful-API-Specification:-ReceivedTimeTable#get-2]]*: receive the time table
 
+## [[TimeTables|RESTful-API-Specification:-TimeTables]]
+
 ## [[College|RESTful-API-Specification:-College]]
 - **[[colleges/|RESTful-API-Specification:-College#list-resource]]**
   - *[[get|RESTful-API-Specification:-College#get]]*: get college list
