@@ -1,0 +1,58 @@
+## Permissions
+**Authenticated** user only <br>
+**Student** only
+# Copy-to-my
+```
+/ttrs/time-tables/copy-to-my/
+```
+## POST
+Copy a time table to the requester's time table.
+
+### Request & Response Examples
+**Success**
+```json
+POST ttrs/time-tables/copy-to-my/
+{
+    "time_table_id": 8
+}
+```
+```json
+HTTP/1.1 201 Created
+Allow: POST, OPTIONS
+Content-Length: 24
+Content-Type: application/json
+Date: Mon, 14 May 2018 10:55:22 GMT
+Server: WSGIServer/0.2 CPython/3.5.2
+Vary: Accept, Cookie
+X-Frame-Options: SAMEORIGIN
+
+{
+    "created_time_table": 9
+}
+```
+# Send
+```
+/ttrs/time-tables/send/
+```
+## POST
+Send requester's time table to another student.
+
+### Request & Response Examples
+**Success**
+```json
+POST ttrs/time-tables/send/
+{
+    "time_table_id": 7,
+    "receiver_name": "stu1"
+}
+```
+```json
+HTTP 201 Created
+Allow: POST, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
+{
+    "created_time_table": 8
+}
+```
