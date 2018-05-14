@@ -47,10 +47,14 @@ POST ttrs/time-tables/send/
 }
 ```
 ```json
-HTTP 201 Created
+HTTP/1.1 201 Created
 Allow: POST, OPTIONS
+Content-Length: 24
 Content-Type: application/json
-Vary: Accept
+Date: Mon, 14 May 2018 10:55:22 GMT
+Server: WSGIServer/0.2 CPython/3.5.2
+Vary: Accept, Cookie
+X-Frame-Options: SAMEORIGIN
 
 {
     "created_time_table": 8
