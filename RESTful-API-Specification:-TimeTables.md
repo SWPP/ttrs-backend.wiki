@@ -30,6 +30,31 @@ X-Frame-Options: SAMEORIGIN
     "created_time_table": 9
 }
 ```
+
+# Bookmark
+```
+/ttrs/time-tables/bookmark/
+```
+## POST
+Bookmark a time table.
+
+### Request & Response Examples
+**Success**
+```json
+HTTP/1.1 201 Created
+Allow: POST, OPTIONS
+Content-Length: 25
+Content-Type: application/json
+Date: Mon, 14 May 2018 11:00:09 GMT
+Server: WSGIServer/0.2 CPython/3.5.2
+Vary: Accept, Cookie
+X-Frame-Options: SAMEORIGIN
+
+{
+    "created_time_table": 10
+}
+```
+
 # Send
 ```
 /ttrs/time-tables/send/
