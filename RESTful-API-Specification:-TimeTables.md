@@ -30,6 +30,29 @@ X-Frame-Options: SAMEORIGIN
     "created_time_table": 9
 }
 ```
+**Error**
+```json
+POST ttrs/time-tables/copy-to-my/
+{
+    "time_table_id": 8
+}
+```
+```json
+HTTP/1.1 400 Bad Request
+Allow: POST, OPTIONS
+Content-Length: 52
+Content-Type: application/json
+Date: Mon, 14 May 2018 11:04:30 GMT
+Server: WSGIServer/0.2 CPython/3.5.2
+Vary: Accept, Cookie
+X-Frame-Options: SAMEORIGIN
+
+{
+    "time_table_id": [
+        "You can send only your tables."
+    ]
+}
+```
 
 # Bookmark
 ```
@@ -54,7 +77,29 @@ X-Frame-Options: SAMEORIGIN
     "created_time_table": 10
 }
 ```
+**Error**
+```json
+POST ttrs/time-tables/bookmark/
+{
+    "time_table_id": 8
+}
+```
+```json
+HTTP/1.1 400 Bad Request
+Allow: POST, OPTIONS
+Content-Length: 52
+Content-Type: application/json
+Date: Mon, 14 May 2018 11:06:45 GMT
+Server: WSGIServer/0.2 CPython/3.5.2
+Vary: Accept, Cookie
+X-Frame-Options: SAMEORIGIN
 
+{
+    "time_table_id": [
+        "You can send only your tables."
+    ]
+}
+```
 # Send
 ```
 /ttrs/time-tables/send/
