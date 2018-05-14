@@ -64,9 +64,9 @@
   - *[[get|RESTful-API-Specification:-ReceivedTimeTable#get-2]]*: receive the time table
 
 ## [[TimeTables|RESTful-API-Specification:-TimeTables]]
-- [[time-tables/copy-to-my/|RESTful-API-Specification:-TimeTables#Copy-to-My]]
-- [[time-tables/bookmark/|RESTful-API-Specification:-TimeTables#Bookmark]]
-- [[time-tables/send/|RESTful-API-Specification:-TimeTables#Send]]
+- **[[time-tables/copy-to-my/|RESTful-API-Specification:-TimeTables#Copy-to-my]]**
+- **[[time-tables/bookmark/|RESTful-API-Specification:-TimeTables#Bookmark]]**
+- **[[time-tables/send/|RESTful-API-Specification:-TimeTables#Send]]**
 
 ## [[College|RESTful-API-Specification:-College]]
 - **[[colleges/|RESTful-API-Specification:-College#list-resource]]**
