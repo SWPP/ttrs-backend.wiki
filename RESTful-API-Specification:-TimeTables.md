@@ -85,3 +85,29 @@ X-Frame-Options: SAMEORIGIN
     "created_time_table": 8
 }
 ```
+**Error**
+```json
+POST ttrs/time-tables/send/
+{
+    "time_table_id": 8
+}
+```
+```json
+HTTP/1.1 400 Bad Request
+Allow: POST, OPTIONS
+Content-Length: 96
+Content-Type: application/json
+Date: Mon, 14 May 2018 11:02:21 GMT
+Server: WSGIServer/0.2 CPython/3.5.2
+Vary: Accept, Cookie
+X-Frame-Options: SAMEORIGIN
+
+{
+    "receiver_name": [
+        "This field is required."
+    ], 
+    "time_table_id": [
+        "You can send only your tables."
+    ]
+}
+```
