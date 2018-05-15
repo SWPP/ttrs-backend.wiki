@@ -70,35 +70,3 @@ Vary: Accept
 ]
 ```
 
--------------------------------------------------------------------------------------------------------------------
-To be deleted...
-# Detail Resource
-
-```
-/ttrs/majors/<int:major_id>/
-```
-
-## Permissions
-**Authenticated** user only
-
-## GET
-Returns the major
-
-### Request & Response Example
-**Success**
-```json
-GET /ttrs/majors/78/
-```
-```json
-HTTP 200 OK
-Allow: GET, HEAD, OPTIONS
-Content-Type: application/json
-Vary: Accept
-
-{
-    "id": 78,
-    "college": 28,
-    "name": "연합전공 계산과학",
-    "department": 111
-}
-```
