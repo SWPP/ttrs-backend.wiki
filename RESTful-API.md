@@ -71,6 +71,10 @@
 - **[[time-tables/send/|RESTful-API-Specification:-TimeTables#send]]**
   - *[[post|RESTful-API-Specification:-TimeTables#post-2]]*: send time table to another user
 
+## [[Semester|RESTful-API-Specification:-Semester]]
+- **[[semesters/|RESTful-API-Specification:-Semester#list-resource]]**
+  - *[[get|RESTful-API-Specification:-Semester#get]]*: get year, semester list
+
 ## [[College|RESTful-API-Specification:-College]]
 - **[[colleges/|RESTful-API-Specification:-College#list-resource]]**
   - *[[get|RESTful-API-Specification:-College#get]]*: get college list
