@@ -147,3 +147,44 @@ Vary: Accept, Cookie
 X-Frame-Options: SAMEORIGIN
 
 ```
+
+---------------------------------------------------------------------------------------------------------------
+# Receive
+
+```
+/ttrs/received-time-tables/<int:received_time_table_id>/receive/
+```
+
+## Permissions
+**Authenticated** user only <br>
+**Student** only
+
+## GET
+Actually receives(`received_at` field is initialized) a timetable from another student and returns that time table.
+
+### Request & Response Example
+**Success**
+```json
+GET /ttrs/received-time-tables/2800/receive/
+```
+```json
+HTTP 200 OK
+Allow: GET, HEAD, OPTIONS
+Content-Type: application/json
+Vary: Accept
+
+{
+    "id": 2800,
+    "sender": "stu1",
+    "title": "2018년 1학기",
+    "memo": "",
+    "year": 2018,
+    "semester": "1학기",
+    "sent_at": "2018-05-28T22:07:42.802532+09:00",
+    "received_at": "2018-05-28T22:10:46.115845+09:00",
+    "owner": 40,
+    "lectures": [
+        10963
+    ]
+}
+```
