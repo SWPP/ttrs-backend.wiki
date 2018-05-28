@@ -40,7 +40,7 @@
 - **[[my-time-tables/|RESTful-API-Specification:-MyTimeTable#list-resource]]**
   - *[[get|RESTful-API-Specification:-MyTimeTable#get]]*: get my time tables
   - *[[post|RESTful-API-Specification:-MyTimeTable#post]]*: create new my time table or overwrite existing my time table
-- **[[my-time-tables/\<int:pk\>/|RESTful-API-Specification:-MyTimeTable#instance-resource]]**
+- **[[my-time-tables/\<int:pk\>/|RESTful-API-Specification:-MyTimeTable#detail-resource]]**
   - *[[get|RESTful-API-Specification:-MyTimeTable#get-1]]*: get the my time table
   - *[[put/patch|RESTful-API-Specification:-MyTimeTable#putpatch]]*: update the my time table
   - *[[delete|RESTful-API-Specification:-MyTimeTable]]*: delete the my time table
@@ -49,7 +49,7 @@
 - **[[bookmarked-time-tables/|RESTful-API-Specification:-BookmarkedTimeTable#list-resource]]**
   - *[[get|RESTful-API-Specification:-BookmarkedTimeTable#get]]*: get bookmarked time tables
   - *[[post|RESTful-API-Specification:-BookmarkedTimeTable#post]]*: create new bookmarked time table
-- **[[bookmarked-time-tables/\<int:pk\>/|RESTful-API-Specification:-BookmarkedTimeTable#instance-resource]]**
+- **[[bookmarked-time-tables/\<int:pk\>/|RESTful-API-Specification:-BookmarkedTimeTable#detail-resource]]**
   - *[[get|RESTful-API-Specification:-BookmarkedTimeTable#get-1]]*: get the bookmarked time table
   - *[[put/patch|RESTful-API-Specification:-BookmarkedTimeTable#putpatch]]*: update the bookmarked time table
   - *[[delete|RESTful-API-Specification:-BookmarkedTimeTable]]*: delete the bookmarked time table
@@ -57,7 +57,7 @@
 ## [[ReceivedTimeTable|RESTful-API-Specification:-ReceivedTimeTable]]
 - **[[received-time-tables/|RESTful-API-Specification:-ReceivedTimeTable#list-resource]]**
   - *[[get|RESTful-API-Specification:-ReceivedTimeTable#get]]*: get received time tables
-- **[[received-time-tables/\<int:pk\>/|RESTful-API-Specification:-ReceivedTimeTable#instance-resource]]**
+- **[[received-time-tables/\<int:pk\>/|RESTful-API-Specification:-ReceivedTimeTable#detail-resource]]**
   - *[[get|RESTful-API-Specification:-ReceivedTimeTable#get-1]]*: get the received time table
   - *[[delete|RESTful-API-Specification:-ReceivedTimeTable]]*: delete the received time table
 - **[[received-time-tables/\<int:pk\>/receive/|RESTful-API-Specification:-ReceivedTimeTable#receive]]**
