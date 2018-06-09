@@ -94,7 +94,7 @@
 # Manager app
 ```/manager/```
 
-**Note:** these API is only for the *admin users*
+**Note:** these APIs are only for the *admin users*
 
 ## [[Crawler|RESTful-API-Specification:-Crawler]]
 - **[[crawlers/|RESTful-API-Specification:-Crawler#list-resource]]**
